@@ -1,0 +1,24 @@
+{
+  "Mean": {
+    "mean_prediction": 0.8972993459009636,
+    "error_over_half": 0.06789895977042842
+  },
+  "Ridge": {
+    "mean_prediction": 0.8974246471931489,
+    "error_over_half": 0.06749319174468278
+  },
+  "HLR": {
+    "mean_prediction": 0.9848324407608237,
+    "error_over_half": 0.06899652902039616
+  },
+  "Ridge0": {
+    "mean_prediction": 0.897331793916066,
+    "error_over_half": 0.0679441929273968
+  },
+  "HLR0": {
+    "mean_prediction": 0.9854677367957587,
+    "error_over_half": 0.06794818408830576
+  },
+  "test_y_mean": 0.8988816248027826,
+  "test_y_one": 0.837920285873552
+}
