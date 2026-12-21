@@ -1,0 +1,28 @@
+5014791 12
+p_recall             1
+delta                2
+learning_language    1
+ui_language          1
+lexeme_string        1
+history_seen         2
+history_correct      2
+session_seen         2
+session_correct      2
+dtype: int64
+count    5.014779e+06
+mean     6.572043e+05
+std      1.950170e+06
+min      1.000000e+00
+25%      4.650000e+02
+50%      4.228400e+04
+75%      3.737310e+05
+max      3.724681e+07
+Name: delta, dtype: float64 count    5.014779e+06
+mean     8.978769e-01
+std      2.676843e-01
+min      0.000000e+00
+25%      1.000000e+00
+50%      1.000000e+00
+75%      1.000000e+00
+max      1.000000e+00
+Name: p_recall, dtype: float64
